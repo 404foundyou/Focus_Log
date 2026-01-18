@@ -1,0 +1,119 @@
+        body{
+            background-color: #1e1e1e;
+           
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        #main_card{
+            background-color: #2b3235;
+            padding: 20px;
+            color: white;
+            display: grid;
+            grid-template-rows: repeat(12,1fr);
+            grid-template-columns: repeat(12,1fr);
+            gap: 1px;
+            height: 100vh;
+
+        }
+
+        #heading{
+            grid-column: 1/13;
+            grid-row: 1/2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(249, 148, 130);
+        }
+        .sub_code{
+            grid-column: 1/4;
+            grid-row: 2/3;
+        }
+        .pending_work{
+            grid-column: 4/7;
+            grid-row: 2/3;
+        }
+        .deadline{
+            grid-column: 7/10;
+            grid-row: 2/3;
+        }
+        .pledge{
+            grid-column: 10/13;
+            grid-row: 2/4;
+            background-color: blue;
+            color: white;
+            border: none;
+        }
+        .pledge:hover{
+            background-color: darkblue;
+            cursor: pointer;
+        }
+        #subcode_ip{
+            grid-column: 1/4;
+            grid-row: 3/4;
+        }
+        #pending_ip{
+            grid-column: 4/7;
+            grid-row: 3/4;
+        }
+        #deadline_ip{
+            grid-column: 7/10;
+            grid-row: 3/4;
+        }
+        #Focus_list{
+            grid-column: 1/13;
+            grid-row: 4/13;
+            
+        }
+        .box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: aqua;
+            color: black;
+        }
+        ul{
+            list-style: none;
+            background-color: rgb(4, 41, 74);
+            color: white;
+            padding: 0%;
+        }
+        .sub_op{
+        
+        }
+        .box1{
+            background-color: brown;
+            grid-row: 1/2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .task_li{
+            display: grid;
+            grid-template-rows: repeat(3,1fr);
+            grid-template-columns: repeat(4,1fr);
+            margin-bottom: 5px;
+            gap: 2px;
+
+        }
+        .completed_btn{
+            background-color: red;
+            color: white;
+            grid-row: 1/4;
+            border: none;
+            padding: 5px;
+        }
+        .completed_btn:hover{
+            background-color: rgb(163, 5, 5);
+            cursor: pointer;
+        }
+        .text{
+            grid-row: 2/4;
+            display: flex;
+            align-items: center;
+            padding: 4px;
+            background-color: yellow;
+            color: black;
+        }
